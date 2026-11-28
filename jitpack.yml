@@ -1,0 +1,6 @@
+# JitPack builds this repository from a Git tag (https://jitpack.io/#titli-video-sdk/titli-video-sdk-android).
+# Coordinates: com.github.titli-video-sdk:titli-video-sdk-android:<tag>
+jdk:
+  - openjdk17
+install:
+  - ./gradlew --no-daemon :titli-video-sdk:publishReleasePublicationToMavenLocal

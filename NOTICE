@@ -1,0 +1,23 @@
+Titli Video SDK for Android
+Copyright (c) 2026 Titli Video SDK. All rights reserved. See LICENSE.
+
+This product includes and depends on third-party open-source software:
+
+LiveKit Android SDK (io.livekit:livekit-android)
+  Copyright LiveKit, Inc.
+  Licensed under the Apache License, Version 2.0
+  https://github.com/livekit/client-sdk-android
+  https://www.apache.org/licenses/LICENSE-2.0
+
+  LiveKit in turn bundles WebRTC (BSD-3-Clause, Copyright The WebRTC project authors),
+  AudioSwitch (Apache-2.0, Copyright Twilio, Inc.), OkHttp (Apache-2.0, Copyright Square, Inc.)
+  and Protocol Buffers (BSD-3-Clause, Copyright Google LLC). Their notices ship inside the
+  respective artifacts.
+
+AndroidX / Jetpack Compose, Kotlin, kotlinx.coroutines
+  Copyright The Android Open Source Project / JetBrains s.r.o.
+  Licensed under the Apache License, Version 2.0
+
+You may not use the Apache-2.0 components except in compliance with that License. Unless required
+by applicable law or agreed to in writing, software distributed under that License is distributed
+on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.
